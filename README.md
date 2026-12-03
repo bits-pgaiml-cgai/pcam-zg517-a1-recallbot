@@ -137,3 +137,5 @@ Procedural memory: `skills/system_prompt_v1.md`, `skills/book_appointment_steps_
 ## LMS zip
 
 `2025paml586_V31_MP1.zip`
+
+Evaluator orientation (GitHub link, folder map, where to find architecture / report / results): [`README.docx`](README.docx). Regenerate with `python scripts/generate_readme_docx.py`.
