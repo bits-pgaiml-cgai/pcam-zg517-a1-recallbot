@@ -136,4 +136,4 @@ Procedural memory: `skills/system_prompt_v1.md`, `skills/book_appointment_steps_
 
 ## LMS zip
 
-`<BITS_ID>_V31_MP1.zip`
+`2025paml586_V31_MP1.zip`
