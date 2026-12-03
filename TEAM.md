@@ -7,6 +7,8 @@
 | Field | Value |
 |-------|--------|
 | Name | Venkata Srinivasa Rao Tunuguntla |
+| BITS ID | 2025paml586 |
+| Email | 2025paml586@wilp.bits-pilani.ac.in |
 | GitHub | [venkat-tunuguntla](https://github.com/venkat-tunuguntla) |
 | Org | [bits-pgaiml-cgai](https://github.com/bits-pgaiml-cgai) |
 | Repo | [pcam-zg517-a1-recallbot](https://github.com/bits-pgaiml-cgai/pcam-zg517-a1-recallbot) |

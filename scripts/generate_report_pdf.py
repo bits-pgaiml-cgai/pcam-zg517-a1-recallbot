@@ -603,7 +603,7 @@ Hybrid retrieval: dense + own BM25 + RRF (k=60), then Twist-B time filter."""
         topMargin=1.4 * cm,
         bottomMargin=1.4 * cm,
         title="RecallBot V31 Mini Project 1 Report",
-        author="Venkata Srinivasa Rao Tunuguntla",
+        author="Venkata Srinivasa Rao Tunuguntla <2025paml586@wilp.bits-pilani.ac.in>",
     )
     doc.build(story)
     print(f"Wrote {OUT}")
