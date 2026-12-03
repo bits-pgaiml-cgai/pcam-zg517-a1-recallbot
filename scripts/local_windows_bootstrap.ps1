@@ -1,5 +1,5 @@
 ﻿# Local Windows PC bootstrap for RecallBot V31 (PCA MZG517)
-# Use this on your home/office Windows machine — NOT on Prayogshala.
+# Use this on a local Windows machine — NOT on Prayogshala.
 # Prayogshala VMs are Ubuntu only; use scripts/prayogshala_bootstrap.sh there.
 #
 # Usage (from repo root):
@@ -43,7 +43,7 @@ if (-not $Py) { throw "Python not found on PATH. Install Python 3.10+." }
 python -m pip install --upgrade pip setuptools wheel
 pip install -r requirements.txt
 
-# Local Windows often blocks Hugging Face (Zscaler) — default to hash embeddings.
+# Local Windows often blocks Hugging Face (proxy/SSL) — default to hash embeddings.
 if (-not $env:RECALLBOT_EMBED_BACKEND) {
   $env:RECALLBOT_EMBED_BACKEND = "hash"
   Write-Host "RECALLBOT_EMBED_BACKEND=hash (local default). Unset this on Prayogshala Ubuntu."

@@ -28,7 +28,7 @@ RecallBot answers clinic policy/FAQ questions with hybrid retrieval (own BM25 + 
 | Environment | OS | Script |
 |-------------|----|--------|
 | **Prayogshala** (graded MiniLM runs) | **Ubuntu VM only** | `scripts/prayogshala_bootstrap.sh` |
-| **Local PC** (dev / Zscaler) | **Windows** | `scripts/local_windows_bootstrap.ps1` |
+| **Local PC** (dev) | **Windows** | `scripts/local_windows_bootstrap.ps1` |
 
 Full Prayogshala guide: [`docs/PRAYOGSHALA_SETUP.md`](docs/PRAYOGSHALA_SETUP.md).
 

@@ -151,7 +151,7 @@ os.environ.setdefault("MPLBACKEND", "Agg")
 os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
 os.environ.setdefault("RECALLBOT_LLM", os.environ.get("RECALLBOT_LLM", "template"))
 
-# Local Windows / Zscaler only:
+# Local Windows / offline-hash only:
 # os.environ["RECALLBOT_EMBED_BACKEND"] = "hash"
 
 ROOT = Path.cwd()

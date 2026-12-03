@@ -20,7 +20,7 @@ SCALE_DAILY_USERS = 5000
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 EMBEDDING_DIM = 384
 EMBEDDING_POOLING = "mean"
-# Set RECALLBOT_EMBED_BACKEND=hash to force offline hashing embeddings (corporate SSL).
+# Set RECALLBOT_EMBED_BACKEND=hash to force offline hashing embeddings (when HF download fails).
 
 CHAT_MODEL = "template-nlg"
 OLLAMA_MODEL = "qwen2.5:1.5b-instruct"

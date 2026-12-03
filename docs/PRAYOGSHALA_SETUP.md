@@ -74,7 +74,7 @@ cd <path>\pcam-zg517-a1-recallbot
 powershell -ExecutionPolicy Bypass -File scripts\local_windows_bootstrap.ps1
 ```
 
-Local default uses `RECALLBOT_EMBED_BACKEND=hash` when Hugging Face/Zscaler blocks MiniLM. Prefer graded MiniLM runs on the Ubuntu Prayogshala VM.
+Local default uses `RECALLBOT_EMBED_BACKEND=hash` when Hugging Face downloads are blocked by network/SSL interception. Prefer graded MiniLM runs on the Ubuntu Prayogshala VM.
 
 ---
 

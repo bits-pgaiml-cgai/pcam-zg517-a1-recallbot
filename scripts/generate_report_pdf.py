@@ -244,7 +244,7 @@ def build():
             "mean pooling — evidence tables in this report are from a local MiniLM run "
             "(hash backend remains available when Hugging Face SSL is blocked). "
             "KB index: flat NumPy cosine for production path; FAISS HNSW experiment in Task 5b. "
-            "Hardware: Windows 11 laptop, CPU, no GPU required.",
+            "Hardware: Windows PC, CPU, no GPU required.",
             st["body"],
         )
     )
